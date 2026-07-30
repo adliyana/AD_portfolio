@@ -10,7 +10,7 @@
 <body>
 
     <header class="header">
-        <a href="a" class="logo"><span>Adib Adliyana</span></span></a>
+        <a href="#about" class="logo"><span>Adib Adliyana</span></a>
 
         <ul class="nav-links">
             <li>
@@ -32,7 +32,7 @@
 
         <i class="fa-solid fa-bars" id="menu-icon"></i>
 
-        <button class="visit-btn">Visit Github</button>
+        <a href="https://github.com/adliyana" target="_blank" class="visit-btn">Visit Github</a>
     </header>
 
     <section id="about" class="about">
@@ -48,13 +48,17 @@
                 </div>
 
                 <div class="btn-group">
-                    <div class="btn">Download Resume</div>
-                    <div class="btn">Contact</div>
-                </div>
+                    <a href="Adib_Adliyana_Resume.pdf" download class="btn">Download Resume</a>
+                    <a href="https://mail.google.com/mail/?view=cm&fs=1&to=adliyanadib@gmail.com&su=Job Opportunity" target="_blank" class="btn">Contact</a>                </div>
 
                 <div class="socials">
-                    <i class="fa-brands fa-github"></i>
-                    <i class="fa-brands fa-linkedin"></i>
+                    <a href="http://www.linkedin.com/in/adibadliyana" target="_blank">
+                        <i class="fa-brands fa-linkedin"></i>
+                    </a>
+                    
+                    <a href="https://github.com/adliyana" target="_blank">
+                        <i class="fa-brands fa-github"></i>
+                    </a>
                 </div>
             </div>
 
@@ -72,32 +76,32 @@
                     <!--Insert 'code' icon -->
                     <i class="fa-solid fa-code"></i> 
                     <span>Software Engineer Intern</span>
-                    <h3>6 months</h3>
-                    <p>Wrote and executed several test cases.</p>
+                    <h3>NextLabs Sdn. Bhd. | October 2024 – March 2025</h3>
+                    <p>As a Software Engineer Intern, I gained hands-on experience in software testing and test automation. I created and executed automated test scripts for SAP applications, verified application functionality and documented testing results. This internship strengthened my skills in Robot Framework, Python, Selenium and collaborative software development.</p>
                 </div>
 
                 <div class="grid-card">
-                    <!--Insert 'file-code' icon -->
+                    <!-- Insert 'file-code' icon
                     <i class="fa-solid fa-file-code"></i>
                     <span>Software Tester</span>
                     <h3>6 months</h3>
-                    <p>Wrote and executed several test cases.</p>
+                    <p>Wrote and executed several test cases.</p> -->
                 </div>
 
                 <div class="grid-card">
-                    <!--Insert 'laptop' icon -->
+                    <!-- Insert 'laptop' icon
                     <i class="fa-solid fa-laptop"></i>
                     <span>Full Stack Developer</span>
                     <h3>6 months</h3>
-                    <p>Wrote and executed several test cases.</p>
+                    <p>Wrote and executed several test cases.</p> -->
                 </div>
 
                 <div class="grid-card">
-                    <!--Insert 'laptop' icon -->
+                    <!-- Insert 'laptop' icon
                     <i class="fa-solid fa-list"></i>
                     <span>Frontend Developer</span>
                     <h3>6 months</h3>
-                    <p>Wrote and executed several test cases.</p>
+                    <p>Wrote and executed several test cases.</p> -->
                 </div>
             </div>
 
@@ -147,18 +151,43 @@
     </section>
 
     <section class="contact" id="contact">
-        <div class="input-box">
+    <div class="input-box">
 
-            <h2 class="section-title">Contact Me</h2>
+        <h2 class="section-title">Contact Me</h2>
+
+        <form action="https://formspree.io/f/xlgqvkgj" method="POST">
 
             <div class="input">
-                <input type="text" placeholder="example@gmail.com">
-                <i class="fa-solid fa-inbox"></i>
+                <input 
+                    type="text" 
+                    name="name" 
+                    placeholder="Your Name" 
+                    required>
             </div>
 
-            <div class="btn">Submit</div>
-        </div>
-    </section>
+            <div class="input">
+                <input 
+                    type="email" 
+                    name="email" 
+                    placeholder="example@gmail.com" 
+                    required>
+            </div>
+
+            <div class="input">
+                <textarea 
+                    name="message" 
+                    placeholder="Your Message"
+                    required></textarea>
+            </div>
+
+            <button type="submit" class="btn">
+                Submit
+            </button>
+
+        </form>
+
+    </div>
+</section>
 
     <footer>
 
