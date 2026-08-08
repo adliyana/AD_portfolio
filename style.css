@@ -78,7 +78,34 @@ li a:hover::before{
     font-size: 2rem;
     display: none;
 }
+#about{
+    position: relative;
+    overflow: hidden;
+}
 
+.about-container{
+    position: relative;
+    z-index: 2;
+}
+#about h1,
+#about h3,
+#about p{
+    color: white;
+}
+
+#about .btn{
+    border: 2px solid white;
+    color: white;
+}
+
+#about .btn:hover{
+    background: white;
+    color: black;
+}
+
+#about .socials i{
+    color: white;
+}
 section{
     min-height: 100vh;
     padding: 8rem 12%;
@@ -196,6 +223,10 @@ section{
     background-clip: text;
     color: transparent;
 }
+.grid-card p{
+    text-align: justify;
+    line-height: 1.6;
+}
 ::-webkit-scrollbar{
     width: 20px;
 }
@@ -206,51 +237,291 @@ section{
     background: linear-gradient(to bottom, #009dff, #ff00ff);
 }
 
-.projects-grid{
-    display: grid;
-    grid-template-columns: repeat(auto-fit,minmax(300px,1fr));
-    gap: 2rem;
+/* =========================================
+   PROJECTS SECTION
+   ========================================= */
+
+.projects-container{
+    position: relative;
+    width: 100%;
+    display: flex;
+    align-items: center;
 }
+
+
+/* =========================================
+   PROJECT SCROLL AREA
+   ========================================= */
+
+.projects-scroll{
+    width: 100%;
+    overflow-x: auto;
+    overflow-y: visible;
+
+    scroll-behavior: smooth;
+
+    /* Hide scrollbar */
+    scrollbar-width: none;
+
+    -ms-overflow-style: none;
+
+    padding: 15px 10px 25px;
+}
+
+/* Hide scrollbar - Chrome, Edge, Safari */
+.projects-scroll::-webkit-scrollbar{
+    display: none;
+}
+
+
+/* =========================================
+   PROJECT CARDS
+   ========================================= */
+
+.projects-grid{
+    display: flex;
+    gap: 2rem;
+
+    width: max-content;
+}
+
+
+/* Individual project card */
 .project-card{
+    flex: 0 0 350px;
+    width: 350px;
+
     padding: 3rem 2rem;
+
     display: flex;
     flex-direction: column;
     align-items: center;
     justify-content: center;
+
     text-align: center;
+
     gap: 1.5rem;
-    border: 2px solid black;
+
+    border: 1px solid rgba(255,255,255,0.3);
     border-radius: 3rem;
+
     cursor: pointer;
+
     transition: 0.3s ease-in-out;
+
+    background: rgba(255,255,255,0.1);
+
+    backdrop-filter: blur(10px);
 }
+
+
+/* Project hover */
 .project-card:hover{
     background-color: black;
     color: white;
-    transform: translateY(-10px)scale(1.02);
+
+    transform: translateY(-10px) scale(1.02);
 }
+
+
+/* Project image */
 .project-card img{
-    width: 20vw;
+    width: 100%;
+    height: 200px;
+    object-fit: contain;
     border-radius: 1rem;
+    display: block;
 }
-.project-card:hover .btn{
-    border: 2px solid white;
-    color: white;
-}
-.project-card:hover .btn:hover{
-    border: 2px solid white;
-    background-color: white;
-    color: black;
-}
+
+
+/* Project title */
 .project-card h3{
     font-size: 2rem;
     font-weight: 500;
 }
 
-.contact{
+
+/* Project buttons */
+.project-card .btn-group{
     display: flex;
+    gap: 1rem;
+
     justify-content: center;
+
+    flex-wrap: wrap;
+}
+
+
+/* Buttons when card is hovered */
+.project-card:hover .btn{
+    border: 2px solid white;
+    color: white;
+}
+
+
+.project-card:hover .btn:hover{
+    border: 2px solid white;
+    background-color: white;
+    color: black;
+}
+
+
+/* =========================================
+   LEFT / RIGHT ARROW BUTTONS
+   ========================================= */
+
+.project-arrow{
+    position: absolute;
+
+    top: 50%;
+
+    transform: translateY(-50%);
+
+    width: 55px;
+    height: 55px;
+
+    border: none;
+
+    border-radius: 50%;
+
+    display: flex;
     align-items: center;
+    justify-content: center;
+
+    cursor: pointer;
+
+    z-index: 10;
+
+    color: white;
+
+    background: linear-gradient(
+        to right,
+        #009dff,
+        #ff00ff
+    );
+
+    box-shadow: 0 5px 20px rgba(0,0,0,0.3);
+
+    transition: 0.3s ease-in-out;
+}
+
+
+/* Arrow icon */
+.project-arrow i{
+    font-size: 1.2rem;
+}
+
+
+/* Arrow hover */
+.project-arrow:hover{
+    transform: translateY(-50%) scale(1.1);
+
+    background: linear-gradient(
+        to right,
+        #ff00ff,
+        #009dff
+    );
+}
+
+
+/* Left arrow */
+.left-arrow{
+    left: -25px;
+}
+
+
+/* Right arrow */
+.right-arrow{
+    right: -25px;
+}
+
+
+/* =========================================
+   MOBILE
+   ========================================= */
+
+@media(max-width:768px){
+
+    .project-card{
+        flex: 0 0 300px;
+        width: 300px;
+    }
+
+    .project-card img{
+        height: 180px;
+    }
+
+    .project-arrow{
+        width: 45px;
+        height: 45px;
+    }
+
+    .left-arrow{
+        left: 5px;
+    }
+
+    .right-arrow{
+        right: 5px;
+    }
+
+}
+
+
+/* Small phones */
+@media(max-width:600px){
+
+    .projects-scroll{
+        padding-left: 5px;
+        padding-right: 5px;
+    }
+
+    .project-card{
+        flex: 0 0 280px;
+        width: 280px;
+    }
+
+    .project-card h3{
+        font-size: 1.5rem;
+    }
+
+    .project-card p{
+        font-size: 0.9rem;
+    }
+
+    /*
+       Make arrows slightly transparent
+       so they don't block the project content.
+    */
+    .project-arrow{
+        width: 40px;
+        height: 40px;
+
+        background: rgba(0,0,0,0.7);
+    }
+
+    .project-arrow i{
+        font-size: 1rem;
+    }
+
+    .left-arrow{
+        left: 0;
+    }
+
+    .right-arrow{
+        right: 0;
+    }
+
+}
+
+/* =========================================
+   CONTACT SECTION
+   ========================================= */
+
+.contact{
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
 }
 
 .input-box{
@@ -259,18 +530,34 @@ section{
     display: flex;
     flex-direction: column;
     align-items: center;
-    justify-content: center;
-    text-align: center;
     gap: 2rem;
 }
 
+.input-box .section-title{
+    margin-bottom: 0;
+}
+
+
+/* Contact Form Container */
 .input-box form{
     width: 100%;
+    padding: 3rem;
+
     display: flex;
     flex-direction: column;
     gap: 1.5rem;
+
+    border: 1px solid rgba(255,255,255,0.3);
+    border-radius: 2rem;
+
+    background: rgba(255,255,255,0.1);
+    backdrop-filter: blur(10px);
+
+    box-shadow: 0 5px 25px rgba(0,0,0,0.2);
 }
 
+
+/* Input Area */
 .input{
     width: 100%;
 }
@@ -279,35 +566,132 @@ section{
 .input textarea{
     width: 100%;
     padding: 1.2rem 1.5rem;
-    border-radius: 1.5rem;
-    border: 2px solid black;
-    font-size: 1.2rem;
+
+    border: none;
+    border-bottom: 2px solid rgba(255,255,255,0.4);
+    border-radius: 0;
+
+    background: transparent;
+    color: white;
+
+    font-size: 1.1rem;
     font-family: 'Poppins';
+
     outline: none;
     resize: none;
 }
 
+
+/* Placeholder */
+.input input::placeholder,
+.input textarea::placeholder{
+    color: rgba(255,255,255,0.7);
+    font-size: 1rem;
+}
+
+
+/* Focus Effect */
+.input input:focus,
+.input textarea:focus{
+    border-bottom-color: #009dff;
+}
+
+
+/* Message Box */
 .input textarea{
     height: 180px;
 }
 
-.input input::placeholder,
-.input textarea::placeholder{
-    color: gray;
-    font-size: 1rem;
-}
 
 /* Submit Button */
 .input-box .btn{
-    background-color: white;
-    font-size: 1.2rem;
-    padding: 0.8rem 3rem;
     align-self: center;
+
+    padding: 0.8rem 3rem;
+
+    background-color: white;
+    color: black;
+
+    font-size: 1.2rem;
 }
 
 .input-box .btn:hover{
     background-color: black;
     color: white;
+}
+
+
+/* =========================================
+   CONTACT - TABLET
+   ========================================= */
+
+@media(max-width:1280px){
+
+    .input-box{
+        max-width: 650px;
+    }
+}
+
+
+/* =========================================
+   CONTACT - MOBILE
+   ========================================= */
+
+@media(max-width:768px){
+
+    .input-box{
+        width: 90%;
+    }
+
+    .input-box form{
+        padding: 2rem;
+    }
+
+    .input input,
+    .input textarea{
+        padding: 1rem 1.2rem;
+        font-size: 1rem;
+    }
+
+    .input textarea{
+        height: 160px;
+    }
+}
+
+
+/* =========================================
+   CONTACT - SMALL MOBILE
+   ========================================= */
+
+@media(max-width:600px){
+
+    .input-box{
+        width: 95%;
+    }
+
+    .input-box form{
+        padding: 1.5rem;
+    }
+
+    .input input,
+    .input textarea{
+        padding: 0.8rem 0.5rem;
+        font-size: 0.95rem;
+    }
+
+    .input input::placeholder,
+    .input textarea::placeholder{
+        font-size: 0.9rem;
+    }
+
+    .input textarea{
+        height: 140px;
+    }
+
+    .input-box .btn{
+        font-size: 1rem;
+        padding: 0.7rem 2.5rem;
+    }
 }
 
 footer{
@@ -345,16 +729,6 @@ footer ul li a{
     }
     .experience-info{
         flex-direction: column;
-    }
-    .input-box input{
-        padding: 2rem 5rem;
-        font-size: 2.5rem;
-    }
-    .input input::placeholder{
-        font-size: 2.5rem;
-    }
-    .input-box i{
-        font-size: 2.5rem;
     }
 }
 @media(max-width:768px){
@@ -435,4 +809,27 @@ footer ul li a{
     footer ul{
         gap: 1rem;
     }
+}
+
+body{
+    background: transparent;
+    color: white;
+}
+.grid-card,
+.project-card{
+    background: rgba(255,255,255,0.1);
+    backdrop-filter: blur(10px);
+    border: 1px solid rgba(255,255,255,0.3);
+}
+
+section{
+    background: transparent;
+}
+
+footer{
+    background: transparent;
+}
+
+html, body{
+    min-height: 100%;
 }

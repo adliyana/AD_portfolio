@@ -7,7 +7,7 @@
     <link rel="stylesheet" href="style.css">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.0/css/all.min.css">
 </head>
-<body>
+<body id="vanta-bg">
 
     <header class="header">
         <a href="#about" class="logo"><span>Adib Adliyana</span></a>
@@ -77,35 +77,35 @@
                     <i class="fa-solid fa-code"></i> 
                     <span>Software Engineer Intern</span>
                     <h3>NextLabs Sdn. Bhd. | October 2024 – March 2025</h3>
-                    <p>As a Software Engineer Intern, I gained hands-on experience in software testing and test automation. I created and executed automated test scripts for SAP applications, verified application functionality and documented testing results. This internship strengthened my skills in Robot Framework, Python, Selenium and collaborative software development.</p>
+                    <p>
+                        As a Software Engineer Intern, I gained hands-on experience in software 
+                        testing and test automation. I created and executed automated test scripts 
+                        for SAP applications, verified application functionality and documented 
+                        testing results. I also contributed to preparing technical documentation 
+                        for the company’s applications to assist and guide incoming interns in 
+                        understanding the system and development processes. This internship strengthened 
+                        my skills in Robot Framework, Python, Selenium, technical documentation 
+                        and collaborative software development.
+                    </p>
                 </div>
 
                 <div class="grid-card">
-                    <!-- Insert 'file-code' icon
+                    <!-- Insert 'file-code' icon -->
                     <i class="fa-solid fa-file-code"></i>
-                    <span>Software Tester</span>
-                    <h3>6 months</h3>
-                    <p>Wrote and executed several test cases.</p> -->
+                    <span>Operator</span>
+                    <h3>Foxconn Technology Malaysia Sdn. Bhd. | July 2025 - March 2026</h3>
+                    <p>
+                        Verified and scanned part codes to ensure accuracy and compliance with
+                        production requirements. Prepared and labeled parts according to the
+                        First In, First Out (FIFO) inventory principle. Retrieved the latest
+                        product model information from internal systems and used Microsoft
+                        Excel to identify and issue the correct parts for production. Monitored 
+                        machine operations and ensured parts were replenished in a timely manner 
+                        to prevent shortages and maintain continuous production.
+                    </p>
                 </div>
 
-                <div class="grid-card">
-                    <!-- Insert 'laptop' icon
-                    <i class="fa-solid fa-laptop"></i>
-                    <span>Full Stack Developer</span>
-                    <h3>6 months</h3>
-                    <p>Wrote and executed several test cases.</p> -->
-                </div>
-
-                <div class="grid-card">
-                    <!-- Insert 'laptop' icon
-                    <i class="fa-solid fa-list"></i>
-                    <span>Frontend Developer</span>
-                    <h3>6 months</h3>
-                    <p>Wrote and executed several test cases.</p> -->
-                </div>
             </div>
-
-            <img src="image.jpeg" alt="">
         </div>
     </section>
 
@@ -113,41 +113,90 @@
 
         <h2 class="section-title">Recent Projects</h2>
 
-        <div class="projects-grid">
+        <div class="projects-container">
 
-            <div class="project-card">
-                <img src="project-1.png" alt="">
-                <h3>Final Year Project</h3>
-                <p>Develop Woman Health Lifestyle Application where the purpose is to provide the user-friendly platform
-                    specifically for woman to track and monitor their daily health.</p>
-                <div class="btn-group">
-                    <div class="btn">Live Demo</div>
-                    <div class="btn">GihHub Repo</div>
+            <!-- Left Arrow -->
+            <button class="project-arrow left-arrow" id="left-arrow" type="button">
+                <i class="fa-solid fa-chevron-left"></i>
+            </button>
+
+            <!-- Scrollable Project Area -->
+            <div class="projects-scroll" id="projects-scroll">
+
+                <div class="projects-grid">
+
+                    <!-- Project 1 -->
+                    <div class="project-card">
+                        <img src="project-1.png" alt="Final Year Project">
+
+                        <h3>Final Year Project</h3>
+
+                        <p>
+                            Develop Woman Health Lifestyle Application where the purpose
+                            is to provide a user-friendly platform specifically for
+                            women to track and monitor their daily health.
+                        </p>
+
+                        <div class="btn-group">
+                            <div class="btn">Live Demo</div>
+                            <div class="btn">GitHub Repo</div>
+                        </div>
+                    </div>
+
+                    <!-- Project 2 -->
+                    <div class="project-card">
+                        <img src="project-2.png" alt="Workshop Project">
+
+                        <h3>Workshop I & II</h3>
+
+                        <p>
+                            My teammate and I developed a Mobile Campus Marketplace System 
+                            (eMart) to provide a trusted platform for students to buy and 
+                            sell products or services within the campus. The application 
+                            aims to create income opportunities for students, improve trust 
+                            between users, and provide a more efficient delivery process. 
+                            The system was developed using Android Studio, PHP, MySQL and Apache.
+
+                        </p>
+
+                        <div class="btn-group">
+                            <div class="btn">Live Demo</div>
+                            <div class="btn">GitHub Repo</div>
+                        </div>
+                    </div>
+
+                    <!-- Project 3 -->
+                    <div class="project-card">
+                        <img src="project-3.png" alt="Project X">
+
+                        <h3>Zero Waste Living</h3>
+
+                        <p>
+                            My teammate and I developed a web application called Zero Waste 
+                            Living to promote sustainable and waste-free lifestyles. The 
+                            platform provides users with useful information on waste reduction, 
+                            reuse, and recycling while creating a supportive community where 
+                            users can share experiences, provide feedback, and encourage one 
+                            another to adopt more environmentally friendly habits.
+                        </p>
+
+                        <div class="btn-group">
+                            <div class="btn">Live Demo</div>
+                            <div class="btn">GitHub Repo</div>
+                        </div>
+                    </div>
+
                 </div>
+
             </div>
 
-            <div class="project-card">
-                <img src="project-2.png" alt="">
-                <h3>Workshop</h3>
-                <p>Develop Woman Health Lifestyle Application where the purpose is to provide the user-friendly platform
-                    specifically for woman to track and monitor their daily health.</p>
-                <div class="btn-group">
-                    <div class="btn">Live Demo</div>
-                    <div class="btn">GihHub Repo</div>
-                </div>
-            </div>
+            <!-- Right Arrow -->
+            <button class="project-arrow right-arrow" id="right-arrow" type="button">
+                <i class="fa-solid fa-chevron-right"></i>
+            </button>
 
-            <div class="project-card">
-                <img src="project-3.png" alt="">
-                <h3>Project X</h3>
-                <p>Develop Woman Health Lifestyle Application where the purpose is to provide the user-friendly platform
-                    specifically for woman to track and monitor their daily health.</p>
-                <div class="btn-group">
-                    <div class="btn">Live Demo</div>
-                    <div class="btn">GihHub Repo</div>
-                </div>
-            </div>
         </div>
+
     </section>
 
     <section class="contact" id="contact">
@@ -212,6 +261,26 @@
         <p class="copyright">© All Right Reserved | Adib Adliyana</p>
     </footer>
 
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r134/three.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/vanta@latest/dist/vanta.net.min.js"></script>
+    
     <script src="script.js"></script>
+
+    <script>
+VANTA.NET({
+    el: "#vanta-bg",
+    mouseControls: true,
+    touchControls: true,
+    gyroControls: false,
+
+    color: 0x9b00ff,
+    backgroundColor: 0x090014,
+
+    points: 18,
+    maxDistance: 30,
+    spacing: 20
+});
+</script>
+
 </body>
 </html>
